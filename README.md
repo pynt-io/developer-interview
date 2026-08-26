@@ -11,7 +11,7 @@ In this interview, you'll implement a core component of an API security testing 
 
 We're interested in:
 
-- How you collaborate with the AI - what you ask it vs. what you do yourself
+- How you collaborate with the AI - what you ask it vs. what you do yourself. 
 - How you review and iterate on output
 - The quality of your design and code
 
@@ -65,16 +65,12 @@ python main.py --rules ./rules --spec ./sample_specs/petstore.yaml
 > **It’s not a long-running service.** It runs, produces output, and exits.
 >
 
-## What to Prioritize
-
-We'd rather see a code **that runs end-to-end on the test data** with fewer features, than more code that doesn't execute. If you're running low on time, cut scope - don't leave broken code.
-
 ---
 
 ## **When You're Done**
 
 Commit your work to a new branch, push, and open a PR.
-If git actions are not available for you, you can zip your code and submit it as an attachment.
+If github actions are not available for you, you can zip your code and submit it as an attachment.
 
 ---
 
