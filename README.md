@@ -47,25 +47,13 @@ Radware's engine container runs automated security tests against customer APIs. 
 
 Given a directory of YAML rule files and an API endpoint, the engine should:
 
-1. Load the rules
-2. Figure out which rules apply to the endpoint
-3. Modify the request according to a rule's mutations (a rule mutation is what the rule specifies to modify the request)
+1. Load the rules + API spec
+2. Apply the rules to the appropriate API endpoints
+3. Send the modified request to the API endpoint
 4. Determine if the response indicates a vulnerability
 
 > The interviewer is your PM - ask them questions if anything is unclear.
 >
-
-**Expected usage:**
-
-example run with sample data:
-```
-python main.py --rules ./rules --spec ./sample_specs/petstore.yaml
-```
-
-> **It’s not a long-running service.** It runs, produces output, and exits.
->
-
----
 
 ## **When You're Done**
 
